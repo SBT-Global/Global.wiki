@@ -1,6 +1,6 @@
 AGILE Process Management:
 
-- Document(Module Stories) (Requirement Gathering)
+- Document Writing(Module Stories) (Requirement Gathering)
 - Review Document (Development Team)
 - Change Requirement (Development Team)(Meeting) (Finalizing Document)
 - Designing (CSS Changes)(If Needed)
