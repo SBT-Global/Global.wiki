@@ -1,6 +1,6 @@
 There are certain way we can manage our project through GitHub.
 
-[SCRUM Master (Project Owner)]
+#SCRUM Master (Project Owner) 
 
 Scrum Master performs the vital role following the Agile development. There are certain things that scrum master has to take care of.
 
