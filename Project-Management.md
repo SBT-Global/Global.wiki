@@ -1,4 +1,6 @@
-There are certain way we can manage our project through GitHub.
+There are certain ways we can manage our project through GitHub.
+
+Following are the processes that a Scrum master and its team follows.
 
 ### SCRUM Master (Project Owner) 
 
