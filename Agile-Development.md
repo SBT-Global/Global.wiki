@@ -4,7 +4,7 @@ AGILE Process Management:
 - Review Document (Development Team)
 - Change Requirement (Development Team)(Meeting) (Finalizing Document)
 - Designing (CSS Changes)(If Needed)
-- Start Development (Developers)
+- Development (Developers)
 - Code Review (Pair Review)
 - Testing(Testing Phase) (QA)
 - Move To Staging (Staging Server)
